@@ -1,16 +1,18 @@
+<p align="right"><a href="./README.es.md">Leer en español</a></p>
+
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Banner de Gustavo" width="100%" />
+  <img src="./assets/banner.jpg" alt="Gustavo's banner" width="100%" />
 </p>
 
-<h1 align="center">Hola, soy Gustavo</h1>
+<h1 align="center">Hi, I'm Gustavo</h1>
 
 <p align="center">
-  <strong>Full Stack Software Engineer</strong> · Arquitectura Web · Mobile · Cloud
+  <strong>Full Stack Software Engineer</strong> · Web · Mobile · Cloud
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/gustavo-lopez">
-    <img src="https://img.shields.io/badge/LinkedIn-09090B?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="20" height="20" alt="LinkedIn" />
   </a>
   <a href="https://github.com/lamperem">
     <img src="https://img.shields.io/badge/GitHub-09090B?style=flat-square&logo=github&logoColor=38BDF8" alt="GitHub" />
@@ -19,24 +21,24 @@
 
 ---
 
-### Sobre mí
+### About me
 
-> Transformo problemas complejos en software claro, estable y mantenible.
+> I turn complex problems into clear, reliable, and maintainable software.
 
-Desarrollo aplicaciones web y móviles cubriendo frontend, backend, bases de datos con foco en arquitecturas ordenadas y buena experiencia de producto.
+I build web and mobile applications across frontend, backend, and databases, focusing on well-structured architectures and great product experiences.
 
-* 📍 **Ubicación:** Guatemala
-* 🚀 **Enfoque actual:** Construyendo productos web/móviles y mejorando calidad, rendimiento y automatización.
-* 🤝 **Disponible para:** Colaboraciones técnicas, desarrollo de producto y roles de ingeniería.
+* 📍 **Location:** Guatemala
+* 🚀 **Current focus:** Building web and mobile products while improving quality, performance, and automation.
+* 🤝 **Open to:** Technical collaborations, product development, and engineering roles.
 
 ---
 
-### Stack principal
+### Core stack
 
 * **Frontend & Mobile:** `Angular` · `React` · `TypeScript` · `Tailwind CSS` · `React Native`
 * **Backend & APIs:** `NestJS` · `Laravel` · `Express`
-* **Bases de Datos:** `PostgreSQL` · `MySQL` · `CouchDB`
-* **DevOps & Calidad:** `Git` · `GitHub Actions` · `Docker` · `Linux`
+* **Databases:** `PostgreSQL` · `MySQL` · `CouchDB`
+* **DevOps & Quality:** `Git` · `GitHub Actions` · `Docker` · `Linux`
 
 <p align="left">
   <img src="https://img.shields.io/badge/React_Native-18181B?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
@@ -54,9 +56,9 @@ Desarrollo aplicaciones web y móviles cubriendo frontend, backend, bases de dat
 
 ---
 
-### Actividad en GitHub
+### GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lamperem&theme=tokyonight" alt="Estadísticas de GitHub de lamperem" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lamperem&theme=tokyonight" alt="Lenguajes de los repositorios de lamperem" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lamperem&theme=tokyonight" alt="GitHub statistics for lamperem" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lamperem&theme=tokyonight" alt="Repository languages for lamperem" />
 </p>
