@@ -56,6 +56,6 @@ Desarrollo aplicaciones web y móviles cubriendo frontend, backend, bases de dat
 ### Actividad en GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lamperem&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub de lamperem" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lamperem&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Lenguajes más usados por lamperem" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lamperem&theme=tokyonight" alt="Estadísticas de GitHub de lamperem" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lamperem&theme=tokyonight" alt="Lenguajes de los repositorios de lamperem" />
 </p>
